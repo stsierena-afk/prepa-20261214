@@ -7,7 +7,6 @@ use Flight;
  
 class TourneeController
 {
-    // formulaire
     public function showTourneeForm(): void
     {
         $this->afficher();

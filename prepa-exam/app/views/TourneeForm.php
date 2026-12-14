@@ -1,6 +1,5 @@
 <?php ob_start(); ?>
 <h1>Formulaire de tournee</h1>
-<?php if (!empty($success)): ?><p style="color:#070"><?= htmlspecialchars($success) ?></p><?php endif; ?>
 <?php if (!empty($error)): ?><p style="color:#b00"><?= htmlspecialchars($error) ?></p><?php endif; ?>
  
 <form method="post" action="/tourneeForm">

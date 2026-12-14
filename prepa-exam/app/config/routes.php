@@ -16,3 +16,4 @@ Flight::route('GET /Motos', [MotoController::class, 'index']);
 Flight::route('POST /pannes', [MotoController::class, 'ajouterPanne']);
 
 Flight::route('GET /Salaire', [SalaireController::class, 'index']);
+Flight::route('POST /Salaire/parametres', [SalaireController::class, 'enregistrerParametres']);

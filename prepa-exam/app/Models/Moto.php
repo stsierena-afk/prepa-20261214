@@ -36,6 +36,23 @@ class Moto
  
     public function tauxPannes(string $mois): array
     {
+        if ($this->db->getAttribute(PDO::ATTR_DRIVER_NAME) === 'mysql') {
+            return $this->select(
+                "WITH RECURSIVE j(moto_id, jour, fin) AS (
+                     SELECT moto_id, date_debut, COALESCE(date_fin, CURRENT_DATE) FROM panne
+                     UNION ALL
+                     SELECT moto_id, DATE_ADD(jour, INTERVAL 1 DAY), fin FROM j WHERE jour < fin
+                 )
+                 SELECT m.immatriculation,
+                        COUNT(DISTINCT j.jour) AS jours,
+                        LEAST(100, COUNT(DISTINCT j.jour) * 100.0 / 25) AS taux
+                 FROM moto m
+                 LEFT JOIN j ON j.moto_id = m.id AND DATE_FORMAT(j.jour, '%Y-%m') = :mois
+                 GROUP BY m.id, m.immatriculation
+                 ORDER BY m.immatriculation",
+                [':mois' => $mois]
+            );
+        }
         return $this->select(
             "WITH RECURSIVE j(moto_id, jour, fin) AS (
                  SELECT moto_id, date_debut, COALESCE(date_fin, date('now', 'localtime')) FROM panne
