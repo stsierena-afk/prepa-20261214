@@ -56,14 +56,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |Tsierena | fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | Anderson| fait | |
+| [x] | Modèle logique de données (MLD) rédigé | tsierena| fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison |anderson | fait | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) |anderson | fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | tsierena| fait | |
+| [x] | Table des pannes de moto (date de début, date de fin) | tsierena| fait | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | tsierena| fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -71,12 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [ok] | Script `insert_data.sql` créé | tsierena| fait | |
+| [ok] | Au moins 4 motos et 4 livreurs | tsierena | fait | |
+| [ok] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | tsierena| fait | |
+| [ok] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |anderson | fait | |
+| [ok] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | anderson| fait | |
+| [ok] | Pannes insérées, dont une qui chevauche deux mois | anderson| fait | |
 
 ## 3. Saisie des tournées
 
